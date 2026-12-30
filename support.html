@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supporto e Guida — TouchDesk</title>
+  <meta name="description" content="Setup guide and support for TouchDesk on macOS, iOS, and iPadOS." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="support">
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-noise"></div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav" id="mainNav" aria-label="Navigazione principale">
+      <a href="index.html" class="brand">
+        <img src="assets/touchdesk-icon.png" alt="Icona TouchDesk" class="brand__icon" width="32" height="32" />
+        <span>TouchDesk</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html#funzionalita" class="nav__link" data-i18n="navFeatures">Funzionalità</a>
+        <a href="index.html#prezzi" class="nav__link" data-i18n="navPricing">Prezzi</a>
+        <a href="privacy.html" class="nav__link" data-i18n="navPrivacy">Privacy</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-switch__btn is-active" data-lang="it" aria-pressed="true">IT</button>
+          <button class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="index.html#download" class="btn btn--primary btn--sm" data-i18n="navDownload">Scarica per Mac</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="prose-wrap">
+    <div class="prose-header">
+      <div class="eyebrow" data-i18n="supEyebrow">Supporto &amp; Guida Rapida</div>
+      <h1 data-i18n="supTitle">Configura TouchDesk in 1 minuto.</h1>
+      <p data-i18n="supSub">Tutto ciò che serve per installare TouchDesk su Mac e collegare iPhone o iPad senza intoppi.</p>
+    </div>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="sup1H">1. Installazione su macOS</h2>
+      <ul>
+        <li data-i18n="sup1L1">Scarica TouchDesk.dmg dalla home page (richiede macOS 15 Sequoia o successivo).</li>
+        <li data-i18n="sup1L2">Apri il file .dmg e trascina TouchDesk nella cartella Applicazioni.</li>
+        <li data-i18n="sup1L3">Avvia TouchDesk: comparirà un’icona dedicata nella barra dei menu in alto e partirà l’assistente guidato.</li>
+      </ul>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="sup2H">2. Permessi di sistema su Mac</h2>
+      <ul>
+        <li data-i18n="sup2L1">Registrazione schermo (Obbligatorio): clicca Apri Registrazione schermo nell’assistente guidato, attiva l’interruttore accanto a TouchDesk e riapri l’app se richiesto da macOS.</li>
+        <li data-i18n="sup2L2">Accessibilità (Consigliato): attiva TouchDesk in Impostazioni di Sistema → Privacy e sicurezza → Accessibilità per abilitare tocco, Apple Pencil, tastiera e gesture a 3 dita.</li>
+        <li data-i18n="sup2L3">Rete locale: premi Consenti quando macOS chiede l’accesso alla rete locale per trovare automaticamente iPhone e iPad.</li>
+      </ul>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="sup3H">3. Primo collegamento con codice QR</h2>
+      <p data-i18n="sup3P">
+        Tieni attivo il Wi-Fi sia sul Mac sia su iPhone o iPad (funziona sia sulla stessa rete sia in connessione diretta Peer-to-Peer senza router). Genera il codice QR su TouchDesk per Mac e inquadralo dall’app su iPhone o iPad.
+      </p>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="sup4H">4. Accesso fuori casa in 5G (Tailscale)</h2>
+      <ul>
+        <li data-i18n="sup4L1">Installa Tailscale sul Mac e su iPhone/iPad accedendo con lo stesso account.</li>
+        <li data-i18n="sup4L2">Dopo aver associato i dispositivi almeno una volta in Wi-Fi, apri TouchDesk sul Mac → Impostazioni → Fuori casa e attiva l’accesso remoto.</li>
+        <li data-i18n="sup4L3">Da quel momento potrai collegarti al Mac anche in 5G o da un altro Wi-Fi con cifratura end-to-end.</li>
+      </ul>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="sup5H">5. Serve ancora aiuto?</h2>
+      <p data-i18n="sup5P">
+        Se riscontri un problema o hai un suggerimento, puoi aprire una segnalazione direttamente nella pagina Issues del repository GitHub di TouchDesk (oppure esportare il log diagnostico dalle impostazioni dell’app).
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:none;padding-top:0;">
+        <span>© <span id="year">2026</span> TouchDesk.</span>
+        <a href="index.html" style="color:var(--accent-bright);" data-i18n="backHome">← Torna alla home</a>
+      </div>
+    </div>
+  </footer>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
