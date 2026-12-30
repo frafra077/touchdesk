@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TouchDesk</title>
+  <meta name="description" content="Privacy Policy for TouchDesk on macOS, iOS, and iPadOS." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="privacy">
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-noise"></div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav" id="mainNav" aria-label="Navigazione principale">
+      <a href="index.html" class="brand">
+        <img src="assets/touchdesk-icon.png" alt="Icona TouchDesk" class="brand__icon" width="32" height="32" />
+        <span>TouchDesk</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html#funzionalita" class="nav__link" data-i18n="navFeatures">Funzionalità</a>
+        <a href="index.html#prezzi" class="nav__link" data-i18n="navPricing">Prezzi</a>
+        <a href="support.html" class="nav__link" data-i18n="navSupport">Supporto</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-switch__btn is-active" data-lang="it" aria-pressed="true">IT</button>
+          <button class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="index.html#download" class="btn btn--primary btn--sm" data-i18n="navDownload">Scarica per Mac</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="prose-wrap">
+    <div class="prose-header">
+      <div class="eyebrow" style="color: var(--success);">Privacy Policy</div>
+      <h1 data-i18n="privTitle">La tua privacy viene prima di tutto.</h1>
+      <p data-i18n="privSub">Ultimo aggiornamento: Dicembre 2026 · Valida per TouchDesk su macOS, iOS e iPadOS.</p>
+    </div>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="priv1H">1. Nessun account, nessun server cloud</h2>
+      <p data-i18n="priv1P">
+        TouchDesk è progettata per funzionare direttamente tra i tuoi dispositivi senza creare account e senza inviare schermate, audio, comandi, appunti o file a server esterni gestiti da noi.
+      </p>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="priv2H">2. Cifratura End-to-End</h2>
+      <p data-i18n="priv2P">
+        Ogni sessione tra il tuo Mac e il tuo iPhone o iPad è protetta da cifratura AES-256-GCM con chiavi negoziate localmente durante l’associazione tramite codice QR. Puoi revocare in qualsiasi momento un dispositivo associato direttamente dal Mac.
+      </p>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="priv3H">3. Permessi di sistema utilizzati</h2>
+      <p data-i18n="priv3P">TouchDesk richiede esclusivamente i permessi strettamente necessari al proprio funzionamento:</p>
+      <ul>
+        <li data-i18n="priv3L1">Registrazione schermo (macOS): necessaria per trasmettere il desktop o il secondo schermo virtuale in tempo reale. Nessun video o screenshot viene registrato, archiviato o inviato a terzi.</li>
+        <li data-i18n="priv3L2">Accessibilità (macOS): necessaria per convertire tocchi, Apple Pencil, tastiera e gesture in input reali sul Mac.</li>
+        <li data-i18n="priv3L3">Rete locale (macOS, iOS, iPadOS): necessaria per scoprire e collegare i tuoi dispositivi in Wi-Fi o Peer-to-Peer diretto.</li>
+        <li data-i18n="priv3L4">Fotocamera (iOS, iPadOS): usata solo per inquadrare il codice QR di associazione del Mac (in alternativa è sempre possibile inserire il codice manualmente).</li>
+        <li data-i18n="priv3L5">Microfono / Riconoscimento vocale (opzionale): usato solo quando attivi manualmente la Dettatura vocale live.</li>
+      </ul>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="priv4H">4. Abbonamenti e pagamenti</h2>
+      <p data-i18n="priv4P">
+        Gli abbonamenti TouchDesk Pro su iPhone e iPad sono gestiti interamente da Apple tramite App Store (StoreKit). Non raccogliamo né abbiamo accesso ai tuoi dati bancari o di fatturazione.
+      </p>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="priv5H">5. Accesso fuori casa (Tailscale) e aggiornamenti Mac</h2>
+      <p data-i18n="priv5P">
+        Se scegli di attivare l’accesso fuori casa tramite Tailscale, il traffico passa attraverso la tua rete privata Tailscale mantenendo la cifratura end-to-end di TouchDesk. Su macOS, il controllo opzionale degli aggiornamenti tramite Sparkle verifica esclusivamente la disponibilità di nuove versioni dell’app.
+      </p>
+    </section>
+
+    <section class="prose-card hairline-top">
+      <h2 data-i18n="priv6H">6. Contatti</h2>
+      <p data-i18n="priv6P">
+        Per qualsiasi domanda sulla privacy o sui tuoi diritti, consulta la pagina Supporto.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:none;padding-top:0;">
+        <span>© <span id="year">2026</span> TouchDesk.</span>
+        <a href="index.html" style="color:var(--accent-bright);" data-i18n="backHome">← Torna alla home</a>
+      </div>
+    </div>
+  </footer>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
