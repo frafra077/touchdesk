@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TouchDesk — Secondo schermo HiDPI e controllo touch per il tuo Mac</title>
+  <meta name="description" content="Trasforma iPhone e iPad in un secondo schermo HiDPI a 60 fps o controlla il tuo Mac con tocco naturale, Apple Pencil, audio stereo AAC e cifratura end-to-end. App companion per Mac gratuita." />
+  <meta property="og:title" content="TouchDesk — Il tuo Mac, a portata di tocco." />
+  <meta property="og:description" content="Secondo schermo HiDPI a 60 fps HEVC 10-bit P3, cursore a 120 Hz, gesture macOS, audio stereo, file e accesso fuori casa. Scarica gratis TouchDesk per macOS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/touchdesk-icon.png" />
+  <meta name="theme-color" content="#040509" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/touchdesk-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-orb ambient-orb--3"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-noise"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav" id="mainNav" aria-label="Navigazione principale">
+      <a href="#top" class="brand">
+        <img src="assets/touchdesk-icon.png" alt="Icona TouchDesk" class="brand__icon" width="32" height="32" />
+        <span>TouchDesk</span>
+      </a>
+
+      <div class="nav__links">
+        <a href="#funzionalita" class="nav__link" data-i18n="navFeatures">Funzionalità</a>
+        <a href="#come-funziona" class="nav__link" data-i18n="navHow">Come funziona</a>
+        <a href="#sicurezza" class="nav__link" data-i18n="navSecurity">Sicurezza</a>
+        <a href="#prezzi" class="nav__link" data-i18n="navPricing">Prezzi</a>
+        <a href="#faq" class="nav__link" data-i18n="navFaq">FAQ</a>
+      </div>
+
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-switch__btn is-active" data-lang="it" aria-pressed="true">IT</button>
+          <button class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#download" class="btn btn--primary btn--sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3"/></svg>
+          <span data-i18n="navDownload">Scarica per Mac</span>
+        </a>
+        <button class="nav__menu-btn" id="menuBtn" aria-label="Apri menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile">
+    <a href="#funzionalita" data-i18n="navFeatures">Funzionalità</a>
+    <a href="#come-funziona" data-i18n="navHow">Come funziona</a>
+    <a href="#sicurezza" data-i18n="navSecurity">Sicurezza</a>
+    <a href="#prezzi" data-i18n="navPricing">Prezzi</a>
+    <a href="#faq" data-i18n="navFaq">FAQ</a>
+    <a href="#download" class="btn btn--primary" style="margin-top:8px;" data-i18n="navDownloadMobile">Scarica per Mac (Gratis)</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__pill">
+          <span class="hero__pill-badge"><span class="pulse-dot"></span> <span data-i18n="heroBadge">Mac Companion Gratuita</span></span>
+          <span data-i18n="heroReqs">macOS 15+ · iOS &amp; iPadOS 18+</span>
+        </div>
+
+        <h1 class="hero__title">
+          <span data-i18n="heroTitle1">Il tuo Mac,</span><br />
+          <span class="gradient-text" data-i18n="heroTitle2">a portata di tocco.</span>
+        </h1>
+
+        <p class="hero__subtitle" data-i18n="heroSub">
+          Trasforma iPhone e iPad in un vero secondo schermo HiDPI a 60 fps oppure controlla il tuo Mac con tocco naturale, Apple Pencil, audio stereo e cifratura end-to-end.
+        </p>
+
+        <div class="hero__ctas">
+          <a href="#download" class="btn btn--primary btn--lg">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="heroCtaPrimary">Scarica per macOS (.dmg)</span>
+          </a>
+          <a href="#funzionalita" class="btn btn--secondary btn--lg" data-i18n="heroCtaSecondary">
+            Scopri le funzioni
+          </a>
+        </div>
+
+        <div class="hero__meta">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="trustFree">App Mac 100% gratuita</span>
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span data-i18n="trustEnc">Cifratura AES-256-GCM</span>
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            <span data-i18n="trustP2p">Wi-Fi &amp; Peer-to-Peer senza router</span>
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="trustZero">Zero account, zero server</span>
+          </span>
+        </div>
+
+        <!-- Interactive Live Showcase -->
+        <div class="stage-shell reveal">
+          <div class="stage-tabs" role="tablist" aria-label="Modalità di utilizzo di TouchDesk">
+            <button class="stage-tab is-active" role="tab" aria-selected="true" data-mode="extend" data-i18n="tabExtend">Secondo Schermo</button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-mode="touch" data-i18n="tabTouch">Tocco &amp; Gesture</button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-mode="quick" data-i18n="tabQuick">Azioni Rapide &amp; Voce</button>
+            <button class="stage-tab" role="tab" aria-selected="false" data-mode="remote" data-i18n="tabRemote">Fuori Casa (5G)</button>
+          </div>
+
+          <div class="stage hairline-top" id="heroStage">
+            <div class="stage__telemetry">
+              <div class="telemetry-pill">
+                <span class="pulse-dot"></span>
+                <span id="stageRoute">Connessione locale · Wi-Fi / P2P Diretto</span>
+              </div>
+              <div class="telemetry-pill" id="stageSpecs">
+                60 fps · HEVC 10-bit Display P3 · Cursore 120 Hz · AES-256-GCM
+              </div>
+            </div>
+
+            <div class="stage__devices">
+              <!-- Animated Gliding macOS Cursor -->
+              <svg class="live-cursor" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5.5 3.2L18.8 14.3L12.7 15.1L15.4 20.6L12.7 21.9L10 16.4L5.5 20.1V3.2Z" fill="#0B0E16" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+
+              <!-- MacBook -->
+              <div>
+                <div class="mac-frame">
+                  <div class="mac-notch" aria-hidden="true"></div>
+                  <div class="mac-screen">
+                    <div class="mac-menubar">
+                      <div class="mac-menubar__left">
+                        <strong></strong>
+                        <span>TouchDesk</span>
+                        <span style="opacity:.58">File</span>
+                        <span style="opacity:.58">Window</span>
+                      </div>
+                      <div class="mac-menubar__right">
+                        <span class="mac-menubar__td">
+                          <span class="pulse-dot"></span>
+                          <span id="macStatusLabel">Estensione attiva</span>
+                        </span>
+                        <span>16:40</span>
+                      </div>
+                    </div>
+                    <div class="mac-workspace">
+                      <div class="mock-window">
+                        <div class="mock-window__dots"><i></i><i></i><i></i></div>
+                        <div style="font-size:.72rem;font-weight:600;color:#dce6f7;" id="macWinTitle">Scrivania principale · MacBook Pro</div>
+                        <div class="code-lines">
+                          <div class="code-line code-line--blue"></div>
+                          <div class="code-line code-line--cyan"></div>
+                          <div class="code-line code-line--med"></div>
+                          <div class="code-line code-line--short"></div>
+                          <div class="code-line code-line--cyan" style="width:62%"></div>
+                        </div>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:9px;">
+                        <div class="mock-popover">
+                          <strong><span id="macSideTitle">Display virtuale HiDPI</span> <span class="mock-popover__tag">LIVE</span></strong>
+                          <span id="macSideDesc">Il cursore passa dal Mac ad iPad con continuità nativa.</span>
+                        </div>
+                        <div class="mock-popover" style="border-color:rgba(255,255,255,0.08);">
+                          <strong><span>Audio &amp; Clipboard</span></strong>
+                          <span>AAC stereo · AES-256-GCM</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mac-dock" aria-hidden="true">
+                      <i></i><i></i><i class="is-td"></i><i></i><i></i><i></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="mac-frame__base"></div>
+              </div>
+
+              <div class="stage__beam" aria-hidden="true"></div>
+
+              <!-- iPad / iPhone -->
+              <div class="device-frame">
+                <div class="device-screen">
+                  <div class="device-topbar">
+                    <span style="font-weight:600;">iPad / iPhone</span>
+                    <span class="device-badge" id="deviceBadge">HiDPI · 60 fps</span>
+                  </div>
+
+                  <div class="device-body">
+                    <div class="device-card">
+                      <div class="device-card__title" id="deviceTitle">Secondo schermo su misura</div>
+                      <div class="device-card__desc" id="deviceDesc">Ruota in verticale o orizzontale e scegli scala Più grande, Predefinita o Più spazio.</div>
+                    </div>
+                    <div class="device-card" style="background:rgba(10,132,255,0.13);border-color:rgba(100,210,255,0.26);">
+                      <div class="device-card__title" id="deviceHighlightTitle">Passaggio fluido del mouse</div>
+                      <div class="device-card__desc" id="deviceHighlightDesc">Sposta il cursore fisico del Mac sul display touch a 120 Hz come su un monitor via cavo.</div>
+                    </div>
+                  </div>
+
+                  <div class="touch-ring" aria-hidden="true"></div>
+
+                  <div class="quick-bar" aria-hidden="true">
+                    <span class="is-hi">Display</span>
+                    <span>Voice</span>
+                    <span>Audio</span>
+                    <span>Files</span>
+                    <span>⌘⌥⌃</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage__caption">
+              <div>
+                <strong id="stageCaptionTitle">Estendi la scrivania del Mac ovunque ti trovi.</strong>
+                <p id="stageCaptionDesc">Crea un display virtuale HiDPI calibrato per iPhone o iPad, con testi nitidi, colori Display P3 e zero lag percepito.</p>
+              </div>
+              <a href="#download" class="btn btn--secondary btn--sm" data-i18n="stageCta">Scarica gratis per Mac →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metrics Strip -->
+        <div class="metrics reveal">
+          <div class="metric-card">
+            <div class="metric-card__value gradient-text">60 fps</div>
+            <div class="metric-card__label" data-i18n="metric1">Video HEVC 10-bit Display P3</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-card__value gradient-text">120 Hz</div>
+            <div class="metric-card__label" data-i18n="metric2">Cursore fluido su ProMotion</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-card__value gradient-text">AES-256</div>
+            <div class="metric-card__label" data-i18n="metric3">Cifratura end-to-end locale</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-card__value gradient-text">&lt; 60 sec</div>
+            <div class="metric-card__label" data-i18n="metric4">Setup guidato con codice QR</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Features -->
+    <section class="section" id="funzionalita">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="featEyebrow">Progettata per l’ecosistema Apple</div>
+          <h2 class="section-title">
+            <span data-i18n="featTitle1">Tutta la potenza del tuo Mac.</span><br />
+            <span data-i18n="featTitle2">La libertà di uno schermo touch.</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="featSub">
+            Ogni dettaglio di TouchDesk è pensato per sembrare nativo su macOS, iOS e iPadOS: niente configurazioni di rete, niente menu macchinosi.
+          </p>
+        </div>
+
+        <div class="bento">
+          <!-- Card 1: Second Screen + Interactive Text Scale Demo -->
+          <article class="bento-card bento-card--wide hairline-top reveal">
+            <div class="bento-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="2"/><rect x="14" y="10" width="8" height="10" rx="2"/><line x1="6" y1="18" x2="10" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="bento1Title">Secondo schermo HiDPI su misura</h3>
+            <p data-i18n="bento1Desc">
+              Controlla l’intero desktop, isola una singola finestra oppure estendi la scrivania del Mac creando un display virtuale Retina dedicato. Si adatta automaticamente a verticale e orizzontale, lascia passare il mouse fisico del Mac senza interruzioni e offre 3 livelli di scala testo.
+            </p>
+
+            <div class="scale-demo">
+              <span class="scale-demo__preview" id="scalePreviewText" data-scale="default" data-i18n="scalePreview">Aa · Testo nitido Retina su iPhone e iPad</span>
+              <div class="scale-demo__controls" role="group" aria-label="Text scale preview">
+                <button class="scale-demo__btn" data-scale="large" data-i18n="scaleLarge">Più grande</button>
+                <button class="scale-demo__btn is-active" data-scale="default" data-i18n="scaleDefault">Predefinita</button>
+                <button class="scale-demo__btn" data-scale="space" data-i18n="scaleSpace">Più spazio</button>
+              </div>
+            </div>
+
+            <div class="chip-row">
+              <span class="chip" data-i18n="chipHevc">HEVC 10-bit Display P3</span>
+              <span class="chip" data-i18n="chipFps">60 fps stabili</span>
+              <span class="chip" data-i18n="chipCursor">Cursore 120 Hz</span>
+              <span class="chip" data-i18n="chipRotate">Rotazione automatica</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Audio + Live Equalizer -->
+          <article class="bento-card hairline-top reveal">
+            <div class="bento-card__icon bento-card__icon--indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </div>
+            <h3 data-i18n="bento2Title">Audio stereo AAC in diretta</h3>
+            <p data-i18n="bento2Desc">
+              Ascolta l’audio del tuo Mac in tempo reale direttamente su iPhone, iPad o AirPods, con streaming AAC leggero e perfettamente sincronizzato.
+            </p>
+            <div class="audio-eq" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </article>
+
+          <!-- Card 3: Touch & Gestures -->
+          <article class="bento-card bento-card--half hairline-top reveal">
+            <div class="bento-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+            </div>
+            <h3 data-i18n="bento3Title">Tocco naturale, Apple Pencil e gesture macOS</h3>
+            <p data-i18n="bento3Desc">
+              Usa macOS come se fosse nato per il touch. Funziona anche con Apple Pencil, trackpad dedicato, tastiera con tasti ⌘ ⌥ ⌃ e periferiche Bluetooth fisiche.
+            </p>
+            <div class="gesture-list">
+              <div class="gesture-item"><strong data-i18n="g1Label">1 dito</strong><span data-i18n="g1Desc">Tocca per cliccare, scorri con inerzia, tieni premuto per trascinare finestre o selezionare testo.</span></div>
+              <div class="gesture-item"><strong data-i18n="g2Label">2 dita</strong><span data-i18n="g2Desc">Clic destro contestuale, pizzica per zoomare e trascina per spostarti nella vista.</span></div>
+              <div class="gesture-item"><strong data-i18n="g3Label">3 dita</strong><span data-i18n="g3Desc">Mission Control verso l’alto, App Exposé verso il basso, cambio Scrivania laterale.</span></div>
+            </div>
+          </article>
+
+          <!-- Card 4: Productivity -->
+          <article class="bento-card bento-card--half hairline-top reveal">
+            <div class="bento-card__icon bento-card__icon--green">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 data-i18n="bento4Title">Voce, appunti, file e Azioni Rapide</h3>
+            <p data-i18n="bento4Desc">
+              Strumenti immediati per lavorare senza interruzioni, sempre a portata di pollice nella barra rapida:
+            </p>
+            <div class="gesture-list">
+              <div class="gesture-item"><strong data-i18n="p1Label">Dettatura</strong><span data-i18n="p1Desc">Parla guardando il Mac: trascrizione sul dispositivo e digitazione live sul Mac.</span></div>
+              <div class="gesture-item"><strong data-i18n="p2Label">Appunti</strong><span data-i18n="p2Desc">Copia un link o un testo sul Mac e incollalo subito su iPhone o iPad.</span></div>
+              <div class="gesture-item"><strong data-i18n="p3Label">File 50 MB</strong><span data-i18n="p3Desc">Invia e ricevi file al volo, anche leggendo direttamente la selezione del Finder.</span></div>
+            </div>
+          </article>
+
+          <!-- Card 5: Connectivity -->
+          <article class="bento-card bento-card--wide hairline-top reveal">
+            <div class="bento-card__icon bento-card__icon--green">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+            </div>
+            <h3 data-i18n="bento5Title">Wi-Fi locale, Peer-to-Peer senza router e 5G fuori casa</h3>
+            <p data-i18n="bento5Desc">
+              A casa o in ufficio usa la rete locale alla massima banda. In treno, in aereo o senza rete? TouchDesk collega Mac e iPhone/iPad direttamente in Peer-to-Peer senza router. E fuori casa, attiva Tailscale per collegarti in 5G con la stessa cifratura end-to-end.
+            </p>
+            <div class="chip-row">
+              <span class="chip" data-i18n="chipLan">Rete locale ultra-veloce</span>
+              <span class="chip" data-i18n="chipP2p">Peer-to-Peer senza Wi-Fi</span>
+              <span class="chip" data-i18n="chip5g">Accesso 5G con Tailscale</span>
+              <span class="chip" data-i18n="chipSiri">Siri &amp; Comandi Rapidi</span>
+            </div>
+          </article>
+
+          <!-- Card 6: Native Menu Bar -->
+          <article class="bento-card hairline-top reveal">
+            <div class="bento-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+            </div>
+            <h3 data-i18n="bento6Title">Nativa, leggera, sempre pronta</h3>
+            <p data-i18n="bento6Desc">
+              L’app companion per Mac vive discretamente nella barra dei menu, riconosce in automatico il modello del tuo Mac e si aggiorna da sola con Sparkle.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section--tight" id="come-funziona">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="howEyebrow">Setup in 3 passi</div>
+          <h2 class="section-title" data-i18n="howTitle">Pronta in meno di un minuto.</h2>
+          <p class="section-subtitle" data-i18n="howSub">
+            Nessun account da creare, nessun indirizzo IP da ricordare. Un assistente guidato sul Mac ti accompagna al primo collegamento.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card hairline-top reveal">
+            <div class="step-card__num">1</div>
+            <h3 data-i18n="step1Title">Installa TouchDesk sul Mac</h3>
+            <p data-i18n="step1Desc">Scarica gratuitamente il file .dmg, trascina TouchDesk in Applicazioni e aprila dalla barra dei menu.</p>
+          </div>
+          <div class="step-card hairline-top reveal">
+            <div class="step-card__num">2</div>
+            <h3 data-i18n="step2Title">Concedi i permessi guidati</h3>
+            <p data-i18n="step2Desc">L’assistente di macOS ti porta direttamente su Registrazione schermo e Accessibilità con stato aggiornato in tempo reale.</p>
+          </div>
+          <div class="step-card hairline-top reveal">
+            <div class="step-card__num">3</div>
+            <h3 data-i18n="step3Title">Inquadra il codice QR</h3>
+            <p data-i18n="step3Desc">Apri TouchDesk su iPhone o iPad, inquadra il QR generato dal Mac e inizia subito a lavorare con il tuo nuovo secondo schermo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Privacy -->
+    <section class="section" id="sicurezza">
+      <div class="container">
+        <div class="security-box hairline-top reveal">
+          <div>
+            <div class="eyebrow" style="color: var(--success);" data-i18n="secEyebrow">Privacy by Design</div>
+            <h2 class="section-title" style="text-align:left;">
+              <span data-i18n="secTitle1">I tuoi schermi restano</span><br />
+              <span data-i18n="secTitle2">solo tra i tuoi dispositivi.</span>
+            </h2>
+            <p class="section-subtitle" style="text-align:left;margin-bottom:22px;" data-i18n="secSub">
+              TouchDesk non usa account, non invia video o input a server cloud e non registra mai ciò che appare sul tuo schermo.
+            </p>
+            <div class="e2ee-pill">
+              <span class="pulse-dot"></span>
+              <span>Mac ⇄ iPhone / iPad · AES-256-GCM E2EE</span>
+            </div>
+            <div>
+              <a href="privacy.html" class="btn btn--secondary btn--sm" data-i18n="secBtn">Leggi la Privacy Policy →</a>
+            </div>
+          </div>
+
+          <div class="security-list">
+            <div class="security-item">
+              <div class="security-item__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="sec1Title">Cifratura End-to-End AES-256-GCM</h4>
+                <p data-i18n="sec1Desc">Video, audio, comandi touch, appunti e file viaggiano cifrati direttamente tra il tuo Mac e il tuo iPhone o iPad.</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-item__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="sec2Title">Blocco Face ID / Touch ID e revoca istantanea</h4>
+                <p data-i18n="sec2Desc">Proteggi le sessioni con biometria su iPhone e iPad, oppure revoca l’accesso a qualsiasi dispositivo con un clic dal Mac.</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-item__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="sec3Title">Zero registrazioni, zero tracking</h4>
+                <p data-i18n="sec3Desc">Il permesso di Registrazione schermo serve esclusivamente allo streaming live: nessun fotogramma viene salvato o caricato online.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--tight" id="prezzi">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom:32px;">
+          <div class="eyebrow" data-i18n="priceEyebrow">Prezzi trasparenti</div>
+          <h2 class="section-title">
+            <span data-i18n="priceTitle1">Gratis sul Mac.</span><br />
+            <span data-i18n="priceTitle2">Flessibile su iPhone e iPad.</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="priceSub">
+            Installa l’app companion su tutti i tuoi Mac senza costi. Su iPhone e iPad sblocca l’esperienza completa con TouchDesk Pro.
+          </p>
+        </div>
+
+        <div style="text-align:center;" class="reveal">
+          <div class="billing-toggle" role="group" aria-label="Scegli frequenza piano">
+            <button class="billing-toggle__btn is-active" data-billing="yearly">
+              <span data-i18n="billYearly">Annuale</span> <span class="save-pill" data-i18n="billSave">Risparmi 33%</span>
+            </button>
+            <button class="billing-toggle__btn" data-billing="monthly" data-i18n="billMonthly">
+              Mensile
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <!-- Mac App Free -->
+          <div class="price-card hairline-top">
+            <div>
+              <span class="price-card__badge price-card__badge--free">macOS 15+</span>
+              <h3 data-i18n="macCardTitle">TouchDesk per Mac</h3>
+              <p style="color:var(--text-secondary);font-size:.94rem;" data-i18n="macCardDesc">L’app companion nativa da installare sul tuo MacBook, iMac o Mac mini.</p>
+              <div class="price-card__price">
+                <span class="price-card__amount" data-i18n="macCardPrice">Gratis</span>
+                <span class="price-card__period" data-i18n="macCardPeriod">per sempre</span>
+              </div>
+              <div class="price-card__note" data-i18n="macCardNote">Download diretto .dmg · Nessun abbonamento sul Mac</div>
+
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="macF1">Installabile su tutti i tuoi Mac (Apple Silicon &amp; Intel)</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="macF2">Motore display virtuale HiDPI e cattura HEVC 10-bit</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="macF3">Setup guidato permessi e associazione QR istantanea</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="macF4">Aggiornamenti automatici integrati</span></li>
+              </ul>
+            </div>
+
+            <a href="#download" class="btn btn--secondary btn--lg" style="width:100%;" data-i18n="macCardCta">Scarica per Mac</a>
+          </div>
+
+          <!-- iOS / iPadOS Pro -->
+          <div class="price-card price-card--featured hairline-top">
+            <div>
+              <span class="price-card__badge price-card__badge--pro" data-i18n="proCardBadge">iPhone &amp; iPad · Condivisione in Famiglia</span>
+              <h3 data-i18n="proCardTitle">TouchDesk Pro</h3>
+              <p style="color:var(--text-secondary);font-size:.94rem;" data-i18n="proCardDesc">Tutte le funzioni professionali sul tuo iPhone e iPad, gestite tramite App Store.</p>
+              <div class="price-card__price">
+                <span class="price-card__amount" id="proPrice">€39,99</span>
+                <span class="price-card__period" id="proPeriod">/ anno</span>
+              </div>
+              <div class="price-card__note" id="proNote">3 giorni di prova gratuita · Solo €3,33 / mese</div>
+
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proF1">Secondo schermo HiDPI + cursore fluido a 120 Hz</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proF2">Streaming 60 fps HEVC 10-bit Display P3</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proF3">Audio stereo AAC live, Dettatura e Scambio file 50 MB</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proF4">Connessione Peer-to-Peer senza router e 5G con Tailscale</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="proF5">Annulla in qualsiasi momento · Condivisibile in Famiglia</span></li>
+              </ul>
+            </div>
+
+            <a href="#download" class="btn btn--primary btn--lg" style="width:100%;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3"/></svg>
+              <span data-i18n="proCardCta">Scarica su App Store (iPhone &amp; iPad)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-box hairline-top reveal">
+          <img src="assets/touchdesk-icon.png" alt="Icona TouchDesk" class="download-box__icon" width="86" height="86" />
+          <h2 data-i18n="dlTitle">Scarica TouchDesk per Mac.</h2>
+          <p data-i18n="dlDesc">
+            Installa l’app companion gratuita sul tuo Mac, concedi i permessi in pochi secondi e collega subito il tuo iPhone o iPad.
+          </p>
+
+          <div class="hero__ctas" style="margin-bottom:0;">
+            <a id="macDownloadBtn" href="https://github.com/frafra077/touchdesk/releases/latest/download/TouchDesk.dmg" class="btn btn--primary btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="dlBtn">Scarica per Mac (.dmg)</span>
+            </a>
+            <!-- Aggiorna questo href con l'URL definitivo dell'App Store (es. https://apps.apple.com/app/idXXXXXXXXXX) -->
+            <a id="appStoreBtn" href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--lg">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3"/></svg>
+              <span data-i18n="dlAppStore">App Store (iPhone &amp; iPad)</span>
+            </a>
+            <a href="support.html" class="btn btn--secondary btn--lg" data-i18n="dlGuide">
+              Guida all’installazione
+            </a>
+          </div>
+
+          <div class="download-specs">
+            <span data-i18n="dlSpec1">Versione 1.0</span>
+            <span>·</span>
+            <span data-i18n="dlSpec2">macOS 15 Sequoia o successivo</span>
+            <span>·</span>
+            <span data-i18n="dlSpec3">Apple Silicon &amp; Intel</span>
+            <span>·</span>
+            <span data-i18n="dlSpec4">App Companion Gratuita</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tight" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="faqEyebrow">Domande frequenti</div>
+          <h2 class="section-title" data-i18n="faqTitle">Tutto quello che c’è da sapere.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1Q">L’app companion per Mac è davvero gratuita?</summary>
+            <div class="faq-item__body" data-i18n="faq1A">
+              Sì, TouchDesk per Mac è completamente gratuita e puoi installarla su tutti i tuoi Mac. L’eventuale abbonamento TouchDesk Pro riguarda solo l’app iPhone/iPad tramite App Store, con prova gratuita sul piano annuale e supporto alla Condivisione in Famiglia.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Posso usare TouchDesk senza Wi-Fi, ad esempio in treno o in aereo?</summary>
+            <div class="faq-item__body" data-i18n="faq2A">
+              Certamente. Ti basta tenere acceso il Wi-Fi su Mac e iPhone o iPad: TouchDesk è in grado di stabilire una connessione Peer-to-Peer diretta tra i due dispositivi anche senza alcun router o connessione internet.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Perché macOS chiede i permessi di Registrazione schermo e Accessibilità?</summary>
+            <div class="faq-item__body" data-i18n="faq3A">
+              Registrazione schermo è richiesto da macOS per catturare il desktop o il display virtuale e trasmetterlo in diretta al tuo dispositivo (nessun video viene mai registrato o salvato). Accessibilità permette a TouchDesk di tradurre tocchi, Apple Pencil, tastiera e gesture a 3 dita in comandi reali sul Mac.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Come funziona il collegamento fuori casa in 5G?</summary>
+            <div class="faq-item__body" data-i18n="faq4A">
+              Installa Tailscale (gratuito per uso personale) sul Mac e su iPhone o iPad con lo stesso account. Dopo il primo abbinamento in Wi-Fi, attiva l’opzione Impostazioni → Fuori casa su TouchDesk per Mac: potrai collegarti ovunque tu sia mantenendo la stessa cifratura end-to-end.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">Quali requisiti di sistema sono necessari?</summary>
+            <div class="faq-item__body" data-i18n="faq5A">
+              TouchDesk richiede macOS 15 (Sequoia) o successivo sul Mac e iOS 18 / iPadOS 18 o successivo su iPhone e iPad.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq6Q">I miei dati o il mio schermo passano da server esterni?</summary>
+            <div class="faq-item__body" data-i18n="faq6A">
+              No. TouchDesk non richiede alcun account e non usa server intermedi proprietari. Video, audio, input, appunti e file vengono scambiati direttamente tra i tuoi dispositivi con cifratura AES-256-GCM.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#top" class="brand">
+            <img src="assets/touchdesk-icon.png" alt="Icona TouchDesk" class="brand__icon" width="32" height="32" />
+            <span>TouchDesk</span>
+          </a>
+          <p data-i18n="footerTagline">Secondo schermo HiDPI e controllo touch nativo per macOS, iPhone e iPad. Veloce, privato, senza compromessi.</p>
+        </div>
+
+        <div class="footer__links">
+          <a href="#funzionalita" data-i18n="navFeatures">Funzionalità</a>
+          <a href="#prezzi" data-i18n="navPricing">Prezzi</a>
+          <a href="#download" data-i18n="navDownload">Scarica per Mac</a>
+          <a href="support.html" data-i18n="navSupport">Supporto</a>
+          <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" data-i18n="footerTerms">Termini d’uso (EULA)</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> <span data-i18n="footerRights">TouchDesk. Tutti i diritti riservati.</span></span>
+        <span data-i18n="footerTm">macOS, iPhone, iPad, Apple Pencil e AirPods sono marchi registrati di Apple Inc.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
